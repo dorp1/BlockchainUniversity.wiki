@@ -1,0 +1,1 @@
+ERC875 for non fungible tokens and simple atomic swaps  https://github.com/ethereum/EIPs/issues/875
